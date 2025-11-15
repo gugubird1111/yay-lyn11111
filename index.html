@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home • Our Dreamworld</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Surprise reveal styling */
+    #secretMessage {
+      display: none;
+      margin-top: 30px;
+      font-size: 20px;
+      color: #A68AC7;
+      animation: fadeIn 1s ease forwards;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .heart-btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: #EFA3C8;
+      color: #2C2437;
+      font-size: 18px;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(44,36,55,0.15);
+      transition: transform 0.2s ease;
+    }
+    .heart-btn:hover {
+      transform: scale(1.05);
+      background: #A68AC7;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Our Dreamworld</h1>
+    <p>This is my little surprise for you 💕<br>
+    A place where our memories, photos, and love live forever.</p>
+
+    <!-- Navigation buttons -->
+    <div class="nav-buttons">
+      <a href="index.html" class="btn">🏠 Home</a>
+      <a href="gallery.html" class="btn alt">📸 Gallery</a>
+      <a href="timeline.html" class="btn">🗓 Timeline</a>
+      <a href="letter.html" class="btn">💌 Love Letter</a>
+    </div>
+
+    <!-- Optional hero image -->
+    <img src="photo_2025-11-15_21-41-29 (2).jpg" alt="Us together" style="width:100%; border-radius:16px; box-shadow:0 8px 20px rgba(44,36,55,0.12); margin-top:20px;">
+
+    <!-- Secret heart button -->
+    <button class="heart-btn" onclick="revealMessage()">💖 Click me</button>
+
+    <!-- Hidden message -->
+    <div id="secretMessage">
+      You are my forever, my safe place, and my happiest dream.  
+      This site is just a small way to show how much I love you 💕
+    </div>
+  </div>
+
+  <script>
+    function revealMessage() {
+      document.getElementById('secretMessage').style.display = 'block';
+    }
+  </script>
+</body>
+</html>

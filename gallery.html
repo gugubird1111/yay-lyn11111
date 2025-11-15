@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Photo Slideshow</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Slideshow styling */
+    .slideshow {
+      position: relative;
+      max-width: 700px;
+      margin: 40px auto;
+    }
+    .slide {
+      display: none;
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(44,36,55,0.15);
+    }
+    .slide.active {
+      display: block;
+      animation: fadeIn 1s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.98); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    .prev, .next {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.8);
+      border: none;
+      font-size: 24px;
+      padding: 8px 12px;
+      cursor: pointer;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(44,36,55,0.2);
+    }
+    .prev { left: -50px; }
+    .next { right: -50px; }
+    .prev:hover, .next:hover {
+      background: #EFA3C8;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Our Slideshow</h1>
+    <p>Click through our memories 💕</p>
+
+    <!-- Navigation buttons -->
+    <div class="nav-buttons">
+      <a href="index.html" class="btn">🏠 Home</a>
+      <a href="gallery.html" class="btn alt">📸 Gallery</a>
+      <a href="timeline.html" class="btn ghost">🗓 Timeline</a>
+      <a href="letter.html" class="btn">💌 Love Letter</a>
+    </div>
+
+    <!-- Slideshow -->
+    <div class="slideshow">
+      <img src="photo_2025-11-15_21-41-31.jpg" alt="memory1" class="slide active">
+      <img src="photo_2025-11-15_21-41-39 (2).jpg"  alt="" class="slide">
+      <img src="photo_2025-11-15_21-41-24.jpg" alt="" class="slide">
+      <img src="photo_2025-11-15_22-38-03.jpg" alt="" class="slide">
+      <img src="photo_2025-11-15_21-41-37.jpg" alt="" class="slide">
+
+      <button class="prev" onclick="changeSlide(-1)">❮</button>
+      <button class="next" onclick="changeSlide(1)">❯</button>
+    </div>
+  </div>
+
+  <script>
+    let current = 0;
+    const slides = document.querySelectorAll('.slide');
+
+    function changeSlide(dir) {
+      slides[current].classList.remove('active');
+      current = (current + dir + slides.length) % slides.length;
+      slides[current].classList.add('active');
+    }
+
+    // Optional: auto-play every 5 seconds
+    setInterval(() => changeSlide(1), 5000);
+  </script>
+</body>
+</html>
+

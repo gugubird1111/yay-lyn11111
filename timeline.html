@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Memories Timeline</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Timeline styling */
+    .timeline {
+      position: relative;
+      margin: 40px auto;
+      max-width: 800px;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 50%;
+      top: 0;
+      bottom: 0;
+      width: 4px;
+      background: #A68AC7;
+      transform: translateX(-50%);
+    }
+    .event {
+      position: relative;
+      width: 50%;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+    .event.left { left: 0; text-align: right; }
+    .event.right { left: 50%; }
+    .event::before {
+      content: '';
+      position: absolute;
+      top: 20px;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #EFA3C8;
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 4px rgba(166,138,199,0.3);
+    }
+    .event.left::before { right: -10px; }
+    .event.right::before { left: -10px; }
+    .event h3 {
+      margin: 0 0 8px;
+      color: #A68AC7;
+    }
+    .event p {
+      margin: 0 0 10px;
+      font-size: 16px;
+      opacity: 0.85;
+    }
+    .event img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(44,36,55,0.12);
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Our Timeline</h1>
+    <p>From March to November — our sweetest memories 💕</p>
+
+    <!-- Navigation buttons -->
+    <div class="nav-buttons">
+      <a href="index.html" class="btn">🏠 Home</a>
+      <a href="gallery.html" class="btn alt">📸 Gallery</a>
+      <a href="timeline.html" class="btn ghost">🗓 Timeline</a>
+      <a href="letter.html" class="btn">💌 Love Letter</a>
+    </div>
+
+    <div class="timeline">
+      <div class="event left">
+        <h3>🌸 March</h3>
+        <p>Where it all began.</p>
+      <img src="photo_2025-11-15_22-05-02 (2).jpg" alt=""/> </div>
+      <div class="event right">
+        <h3>🌼 April</h3>
+        <p>u say u like me</p>
+      <img src="photo_2025-11-15_21-41-33.jpg" alt=""/> </div>
+      <div class="event left">
+        <h3>🌷 May</h3>
+        <p>Our first kiss</p>
+       <img src="photo_2025-11-15_21-41-30.jpg" alt=""/></div>
+      <div class="event right">
+        <h3>🌞 June</h3>
+        <p>I confessed to you nooooo</p>
+       <img src="photo_2025-11-15_22-11-43.jpg" alt=""/></div>
+      <div class="event left">
+        <h3>🌻 July</h3>
+        <p>WEST COAST PARK YAY</p>
+      <img src="photo_2025-11-15_22-16-23.jpg" alt=""/> </div>
+      <div class="event right">
+        <h3>🌹 August</h3>
+        <p>HAPPY NATIONAL GF DAYYY</p>
+      <img src="photo_2025-11-15_22-18-39.jpg"  alt=""/> </div>
+      <div class="event left">
+        <h3>🍂 September</h3>
+        <p>moviee date</p>
+      <img src="photo_2025-11-15_22-22-03.jpg"  alt=""/> </div>
+      <div class="event right">
+        <h3>🎃 October</h3>
+        <p>yay so cute calling</p>
+      <img src="photo_2025-11-15_21-41-36.jpg"  alt=""/> </div>
+      <div class="event left">
+        <h3>🍁 November</h3>
+        <p>i was sick and u take care me yayss</p>
+      <img src="photo_2025-11-15_06-07-32.jpg" alt=""/> </div>
+    </div>
+  </div>
+</body>
+</html>
